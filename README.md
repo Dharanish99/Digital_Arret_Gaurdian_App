@@ -1,5 +1,7 @@
 # Guardian — Digital Arrest Protection System
 
+[**Placement and demo guide**](docs/PLACEMENT_GUIDE.md)
+
 Guardian is an elite mobile security application built with React Native and Expo. It is designed to protect users against "Digital Arrest" fraud by monitoring the acoustic environment for red-flag phrases and providing a critical intervention system.
 
 ## 🛡️ Key Features
